@@ -1,0 +1,11 @@
+{
+  "name": "dc-plugin-pilot",
+  "owner": { "name": "DataCompass" },
+  "plugins": [
+    {
+      "name": "pilot-analyst",
+      "source": "./pilot-analyst",
+      "description": "DataCompass pilot: tests private-repo plugin install and update flow"
+    }
+  ]
+}

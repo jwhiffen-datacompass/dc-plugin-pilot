@@ -1,0 +1,5 @@
+{
+  "name": "pilot-analyst",
+  "version": "0.1.0",
+  "description": "Pilot plugin: carries a test skill to verify install + update from a private repo"
+}
